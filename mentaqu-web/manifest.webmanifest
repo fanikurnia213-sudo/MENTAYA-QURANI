@@ -1,0 +1,17 @@
+{
+  "name": "MENTA-QU — Media Edukasi dan Teknologi Al-Qur'an",
+  "short_name": "MENTA-QU",
+  "description": "Metode KUNCI: dari huruf hingga mengaji dan sholat yang benar",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF7EC",
+  "theme_color": "#064E3B",
+  "lang": "id",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
